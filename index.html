@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hello World</title>
+</head>
+<style>
+/* helps create a smooth transition between light and dark modes */
+    body {
+            transition: background-color 0.6s ease-in-out, color 0.6s ease-in-out;
+        }
+/* sets the code for dark mode */
+    .dark-mode {
+            background-color: #121212;
+            color: #ffffff;
+        }
+/* gives the button its base styling */
+    #themeButton {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            background-color: #4CAF50;
+            color: white;
+            transition: background-color 0.6s ease-in-out, color 0.6s ease-in-out;
+        }
+/* makes the paragraph text larger and easier to read */
+    p {
+       font-size: 20px;
+       }
+</style>
+
+<body>
+    <p>This is a test page for a light and dark mode transition.</p>
+    <h1>Hello, World!</h1>
+
+<!-- gives the button an Id that can be tracked by the main.js file -->
+   <button id="themeButton" onclick="toggleTheme()">Day</button>
+   <script src="main.js"></script>
+</body>
+
+</html>
